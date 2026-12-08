@@ -1,0 +1,6 @@
+{
+  "name": "Mini Weather",
+  "description": "मिनी वेदर - आज की तारीख, दिन, त्यौहार, गर्मी-ठंड मीटर, सूरज तापमान, सेहतमंद फल गाइड और दो सहायक एआई (ऐप एआई व प्रॉब्लम सॉल्वर)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
